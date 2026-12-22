@@ -1,10 +1,10 @@
 [dependency-groups]
 dev = [
-    "prek>=0.4.11",
+    "prek>=0.5.11",
 ]
 dns = [
     "octodns>=1.21.0",
-    "octodns-cloudflare>=1.2.0",
+    "octodns-cloudflare>=2.0.1",
 ]
 
 [tool.uv]
